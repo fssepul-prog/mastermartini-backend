@@ -23,6 +23,8 @@ public class SecurityConfig {
         .exceptionHandling(e -> e.authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
         .authorizeHttpRequests(auth -> auth
             .requestMatchers(HttpMethod.GET, "/api/v1/estado").permitAll()
+            // Spring reenvía los errores a /error: si exigiera sesión, un 403 terminaría llegando como 401.
+            .requestMatchers("/error").permitAll()
             .anyRequest().authenticated());
     return http.build();
   }

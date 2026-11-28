@@ -25,8 +25,30 @@ Todas las rutas empiezan con `/api/v1`.
 | Microservicio | Método y ruta | Acceso | Descripción |
 |---|---|---|---|
 | Todos | `GET /api/v1/estado` | Público | Indica si el microservicio está encendido |
+| ms-usuarios | `POST /api/v1/auth/registro` | Público | Crea una cuenta de cliente y devuelve su token |
+| ms-usuarios | `POST /api/v1/auth/login` | Público | Inicia sesión y devuelve el token (JWT, 1 hora) |
+| ms-usuarios | `GET /api/v1/usuarios/me` | Con sesión | Datos de la propia cuenta |
+| ms-usuarios | `POST /api/v1/usuarios/me/eliminacion` | Cliente | Programa la eliminación de la propia cuenta a 12 días; se confirma con el correo |
+| ms-usuarios | `DELETE /api/v1/usuarios/me/eliminacion` | Cliente | Cancela la eliminación programada |
+| ms-usuarios | `GET /api/v1/usuarios` | Administrador | Lista todas las cuentas |
+| ms-usuarios | `POST /api/v1/usuarios` | Administrador | Crea una cuenta con cualquier rol |
+| ms-usuarios | `PUT /api/v1/usuarios/{id}/rol` | Administrador | Cambia el rol (cliente, vendedor o administrador) |
+| ms-usuarios | `POST /api/v1/usuarios/{id}/eliminacion` | Administrador | Programa la eliminación a 12 días; la cuenta queda suspendida |
+| ms-usuarios | `DELETE /api/v1/usuarios/{id}/eliminacion` | Administrador | Cancela la eliminación programada |
+| ms-pedidos | `GET /api/v1/pedidos/pendientes/cantidad?usuarioId=` | Cliente (propio) o administrador | Pedidos pendientes de un cliente; ms-usuarios lo consulta antes de eliminar una cuenta |
 
-La tabla se completa en cada fase del proyecto.
+Sin token, las rutas protegidas responden **401**; con un rol sin permiso, **403**. Los errores llegan como `{"error": "..."}` y los de validación incluyen `"campos"` con el mensaje de cada campo.
+
+### Reglas de las cuentas
+
+- Desde la app solo se registran clientes. Las cuentas de vendedor y administrador las crea un administrador.
+- La eliminación se ejecuta **12 días** después de pedirla (tarea diaria a las 03:00). Si la pide el cliente, puede iniciar sesión y cancelarla; si la pide un administrador, la cuenta queda suspendida.
+- No se puede eliminar una cuenta con pedidos pendientes, ni el administrador puede eliminarse o cambiar su propio rol. Siempre queda al menos un administrador.
+- Un token antiguo deja de servir si la cuenta se suspende o cambia de rol.
+
+### Administrador por defecto
+
+Al iniciar `ms-usuarios` por primera vez se crea `admin@mastermartini.local` con la contraseña de la variable `ADMIN_PASSWORD`. Si la variable no existe, la cuenta no se crea.
 
 ## Requisitos
 
@@ -49,6 +71,10 @@ La tabla se completa en cada fase del proyecto.
    export JWT_SECRET=tu_secreto_base64
    ```
    Si MySQL no usa el puerto 3306, define también `USUARIOS_DB_URL`. Cada microservicio usa su propio prefijo: `USUARIOS_`, `CONTENIDOS_`, `CATALOGO_` o `PEDIDOS_`.
+
+   Todos los microservicios necesitan el mismo `JWT_SECRET`, y `ms-usuarios` además `ADMIN_PASSWORD`.
+
+   > **Git Bash:** si un valor empieza con `/`, Git Bash lo convierte en una ruta de Windows antes de pasarlo a Java y el microservicio no arranca (`Illegal base64 character: ':'`). Antes de iniciar, ejecuta `export MSYS2_ENV_CONV_EXCL="*"`, o inicia los microservicios desde PowerShell.
 
 ## Ejecutar
 
