@@ -3,7 +3,8 @@
 Backend de la app móvil **Master Martini**: cuatro microservicios en Spring Boot, cada uno con su propia base de datos MySQL. La app Android se conecta a ellos mediante una API REST.
 
 > Proyecto académico de **DSY1105 Desarrollo de Aplicaciones Móviles** (Duoc UC).
-> Integrantes: Felipe Echeverría · _[integrante 2]_
+> Alumno: Felipe Echeverría
+> Profresor: Diego Cares Gonzales
 
 ## Microservicios
 
