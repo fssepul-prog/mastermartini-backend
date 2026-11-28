@@ -1,0 +1,13 @@
+# Variables de entorno con contraseñas reales: nunca se suben.
+.env
+
+# Compilación de Maven
+target/
+
+# Editores
+.idea/
+.vscode/
+*.iml
+
+# Registros
+*.log

@@ -1,0 +1,19 @@
+# MySQL con las 4 bases de datos, una por microservicio. Los microservicios se agregan en la fase 4 (despliegue).
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: mastermartini-mysql
+    env_file: .env
+    ports:
+      - "${MYSQL_PORT:-3306}:3306"
+    volumes:
+      - mysql-datos:/var/lib/mysql
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-p$${MYSQL_ROOT_PASSWORD}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  mysql-datos:

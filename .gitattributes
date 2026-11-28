@@ -1,0 +1,4 @@
+# Los scripts que corren dentro de Docker (Linux) necesitan saltos de línea LF.
+*.sh text eol=lf
+mvnw text eol=lf
+*.cmd text eol=crlf
