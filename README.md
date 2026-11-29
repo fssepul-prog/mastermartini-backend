@@ -143,6 +143,47 @@ curl http://localhost:8081/api/v1/estado
 
 En VS Code también puedes iniciarlos desde el panel **Spring Boot Dashboard** (extensión Spring Boot Extension Pack).
 
+## Despliegue en AWS EC2
+
+El backend está publicado en una instancia **EC2** con Docker: un contenedor de MySQL con las 4 bases y un contenedor por microservicio. La app se conecta a la IP elástica **54.90.118.204**, puertos 8081 a 8084.
+
+| Recurso | Configuración |
+|---|---|
+| Instancia | Ubuntu Server 24.04 LTS, `t3.medium` (2 vCPU, 4 GB), 20 GB gp3, región us-east-1 |
+| IP | Elástica (no cambia al detener y encender la instancia) |
+| Grupo de seguridad | Entrada: SSH (22) solo desde la IP del administrador; TCP 8081-8084 desde cualquier lugar. MySQL (3306) **no** está abierto a internet |
+| Memoria | Cada microservicio tiene un límite de 400 MB (`mem_limit` en `docker-compose.yml`) |
+
+### Archivos del despliegue
+
+- `Dockerfile`: imagen de un microservicio (Java 21 JRE + su `.jar`). Sirve para los 4; `docker-compose.yml` indica cuál con el argumento `SERVICIO`.
+- `docker-compose.yml`: MySQL siempre; los 4 microservicios con el perfil `app`. Dentro de Docker, los microservicios se llaman por su nombre (`http://ms-catalogo:8083`) y entran a MySQL como `mysql:3306`.
+- `.dockerignore`: al construir las imágenes solo se envían los `.jar`, nunca el código ni el `.env`.
+
+### Publicar o actualizar el backend
+
+1. Compila los 4 `.jar` en tu computador (en cada carpeta `ms-*`):
+   ```bash
+   ./mvnw -DskipTests package
+   ```
+2. Copia al servidor `Dockerfile`, `.dockerignore`, `docker-compose.yml`, `db/init/`, `ms-catalogo/imagenes/` y los 4 `ms-*/target/*.jar`, manteniendo las carpetas, dentro de `~/mastermartini`:
+   ```bash
+   scp -i mastermartini.pem -r ... ubuntu@54.90.118.204:~/mastermartini/
+   ```
+3. La primera vez, copia también un `.env` para el servidor. Igual al tuyo, pero con `MYSQL_ROOT_PASSWORD` completo (lo usa Docker para crear las bases).
+4. En el servidor, levanta o actualiza todo:
+   ```bash
+   cd ~/mastermartini
+   sudo docker compose --profile app up -d --build
+   sudo docker compose --profile app ps
+   ```
+5. Comprueba desde tu computador: `curl http://54.90.118.204:8081/api/v1/estado` (y 8082, 8083, 8084).
+
+- Los datos de MySQL viven en el volumen `mysql-datos`: no se pierden al actualizar los microservicios ni al reiniciar la instancia (los contenedores vuelven a arrancar solos).
+- Las fotos del catálogo, incluidas las que sube el administrador, quedan en `~/mastermartini/ms-catalogo/imagenes`.
+- Registros de un microservicio: `sudo docker compose logs -f ms-pedidos`.
+- Para no gastar crédito, detén la instancia cuando no se use (**Instance state → Stop**) y vuelve a iniciarla antes de usar la app.
+
 ## Pruebas y cobertura
 
 ```bash

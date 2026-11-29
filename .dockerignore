@@ -1,0 +1,3 @@
+# Al construir las imágenes solo se envían los .jar compilados: nada de código, ni .env, ni contraseñas.
+*
+!ms-*/target/*.jar

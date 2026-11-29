@@ -1,11 +1,28 @@
-# MySQL con las 4 bases de datos, una por microservicio. Los microservicios se agregan en la fase 4 (despliegue).
+# MySQL con las 4 bases de datos (una por microservicio) y, con el perfil "app", los 4 microservicios.
+#   Solo la base (desarrollo):        docker compose up -d
+#   Todo el backend (EC2 o pruebas):  docker compose --profile app up -d --build
+# Antes de usar el perfil "app" hay que compilar los .jar (ver README, sección Despliegue).
+
+x-microservicio: &microservicio
+  build:
+    context: .
+  profiles: ["app"]
+  restart: unless-stopped
+  env_file: .env
+  mem_limit: 400m
+  depends_on:
+    mysql:
+      condition: service_healthy
+
 services:
   mysql:
     image: mysql:8.4
     container_name: mastermartini-mysql
+    restart: unless-stopped
     env_file: .env
     ports:
-      - "${MYSQL_PORT:-3306}:3306"
+      # Solo accesible desde el mismo equipo: en EC2, MySQL no queda expuesto a internet.
+      - "127.0.0.1:${MYSQL_PORT:-3306}:3306"
     volumes:
       - mysql-datos:/var/lib/mysql
       - ./db/init:/docker-entrypoint-initdb.d:ro
@@ -14,6 +31,49 @@ services:
       interval: 10s
       timeout: 5s
       retries: 10
+
+  ms-usuarios:
+    <<: *microservicio
+    build:
+      context: .
+      args: { SERVICIO: ms-usuarios }
+    ports: ["8081:8081"]
+    environment:
+      USUARIOS_DB_URL: jdbc:mysql://mysql:3306/mm_usuarios?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      PEDIDOS_URL: http://ms-pedidos:8084
+
+  ms-contenidos:
+    <<: *microservicio
+    build:
+      context: .
+      args: { SERVICIO: ms-contenidos }
+    ports: ["8082:8082"]
+    environment:
+      CONTENIDOS_DB_URL: jdbc:mysql://mysql:3306/mm_contenidos?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+
+  ms-catalogo:
+    <<: *microservicio
+    build:
+      context: .
+      args: { SERVICIO: ms-catalogo }
+    ports: ["8083:8083"]
+    environment:
+      CATALOGO_DB_URL: jdbc:mysql://mysql:3306/mm_catalogo?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      IMAGENES_DIR: /app/imagenes
+    # Las fotos del catálogo (y las que suba el administrador) quedan en la carpeta del servidor.
+    volumes:
+      - ./ms-catalogo/imagenes:/app/imagenes
+
+  ms-pedidos:
+    <<: *microservicio
+    build:
+      context: .
+      args: { SERVICIO: ms-pedidos }
+    ports: ["8084:8084"]
+    environment:
+      PEDIDOS_DB_URL: jdbc:mysql://mysql:3306/mm_pedidos?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      CATALOGO_URL: http://ms-catalogo:8083
+      USUARIOS_URL: http://ms-usuarios:8081
 
 volumes:
   mysql-datos:
