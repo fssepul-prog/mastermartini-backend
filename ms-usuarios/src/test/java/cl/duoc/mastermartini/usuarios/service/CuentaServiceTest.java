@@ -61,6 +61,15 @@ class CuentaServiceTest {
   }
 
   @Test
+  void guardaLaDireccionDeDespachoSinEspaciosSobrantes() {
+    Respuestas.Cuenta c = cuentas.guardarDespacho("ana@correo.cl", new Solicitudes.Despacho(" Av. Matta 123 ", "Santiago ", " Metropolitana"));
+
+    assertThat(c.direccion()).isEqualTo("Av. Matta 123");
+    assertThat(c.comuna()).isEqualTo("Santiago");
+    assertThat(c.region()).isEqualTo("Metropolitana");
+  }
+
+  @Test
   void unaCuentaQueNoExisteResponde404() {
     esperarError(() -> cuentas.perfil("nadie@correo.cl"), HttpStatus.NOT_FOUND);
     esperarError(() -> cuentas.cancelarEliminacionPorAdmin(99L), HttpStatus.NOT_FOUND);

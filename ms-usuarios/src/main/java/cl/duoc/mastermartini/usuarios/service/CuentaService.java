@@ -36,6 +36,14 @@ public class CuentaService {
     return Respuestas.Cuenta.de(porCorreo(correo));
   }
 
+  public Respuestas.Cuenta guardarDespacho(String correo, Solicitudes.Despacho datos) {
+    Usuario u = porCorreo(correo);
+    u.setDireccion(datos.direccion().trim());
+    u.setComuna(datos.comuna().trim());
+    u.setRegion(datos.region().trim());
+    return Respuestas.Cuenta.de(usuarios.save(u));
+  }
+
   public List<Respuestas.Cuenta> listar() {
     return usuarios.findAll().stream().map(Respuestas.Cuenta::de).toList();
   }

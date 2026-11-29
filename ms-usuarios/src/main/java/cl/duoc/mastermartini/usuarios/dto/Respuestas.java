@@ -20,12 +20,16 @@ public final class Respuestas {
       Rol rol,
       EstadoCuenta estado,
       LocalDate eliminacionProgramadaPara,
-      boolean eliminacionPorAdmin) {
+      boolean eliminacionPorAdmin,
+      String direccion,
+      String comuna,
+      String region) {
 
     public static Cuenta de(Usuario u) {
       return new Cuenta(
           u.getId(), u.getNombre(), u.getCorreo(), u.getTelefono(), u.getRutEmpresa(), u.getTipoNegocio(),
-          u.getRol(), u.getEstado(), u.getEliminacionProgramadaPara(), u.isEliminacionPorAdmin());
+          u.getRol(), u.getEstado(), u.getEliminacionProgramadaPara(), u.isEliminacionPorAdmin(),
+          u.getDireccion(), u.getComuna(), u.getRegion());
     }
   }
 

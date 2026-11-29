@@ -34,6 +34,11 @@ public class CuentaController {
     return cuentas.perfil(usuario.getName());
   }
 
+  @PutMapping("/me/despacho")
+  public Respuestas.Cuenta guardarDespacho(Principal usuario, @Valid @RequestBody Solicitudes.Despacho datos) {
+    return cuentas.guardarDespacho(usuario.getName(), datos);
+  }
+
   @PostMapping("/me/eliminacion")
   public Respuestas.Cuenta programarMiEliminacion(
       Principal usuario,

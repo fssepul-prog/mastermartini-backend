@@ -48,5 +48,12 @@ public final class Solicitudes {
 
   public record CambiarRol(@NotNull(message = "Elige un rol") Rol rol) {}
 
+  // Dirección que el cliente usa para sus pedidos; queda guardada para la próxima compra.
+  public record Despacho(
+      @NotBlank(message = "Ingresa la calle y el número") @Size(max = 120, message = "Máximo 120 caracteres")
+          String direccion,
+      @NotBlank(message = "Ingresa la comuna") @Size(max = 60, message = "Máximo 60 caracteres") String comuna,
+      @NotBlank(message = "Elige la región") @Size(max = 60, message = "Máximo 60 caracteres") String region) {}
+
   public record ConfirmarEliminacion(@NotBlank(message = "Escribe el correo con el que te registraste") String correo) {}
 }

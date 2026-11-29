@@ -38,7 +38,7 @@ class ControladoresTest {
 
   private static final Respuestas.Cuenta ANA = new Respuestas.Cuenta(
       2L, "Ana Pérez", "ana@correo.cl", "912345678", "76.123.456-0", "Pastelería",
-      Rol.CLIENTE, EstadoCuenta.ACTIVA, null, false);
+      Rol.CLIENTE, EstadoCuenta.ACTIVA, null, false, null, null, null);
   private static final String REGISTRO_VALIDO = """
       {"nombre":"Ana Pérez","correo":"ana@correo.cl","telefono":"912345678","rutEmpresa":"76.123.456-0",
        "tipoNegocio":"Pastelería","clave":"secreta123","aceptaTerminos":true}""";
@@ -125,6 +125,25 @@ class ControladoresTest {
         .andExpect(status().isOk());
     mvc.perform(delete("/api/v1/usuarios/me/eliminacion").with(user("ana@correo.cl").roles("CLIENTE")))
         .andExpect(status().isOk());
+  }
+
+  @Test
+  void elClienteGuardaSuDireccionDeDespachoValidada() throws Exception {
+    when(cuentas.guardarDespacho(eq("ana@correo.cl"), any())).thenReturn(ANA);
+
+    mvc.perform(put("/api/v1/usuarios/me/despacho").with(user("ana@correo.cl").roles("CLIENTE"))
+            .contentType(MediaType.APPLICATION_JSON)
+            .content("{\"direccion\":\"Av. Matta 123\",\"comuna\":\"Santiago\",\"region\":\"Metropolitana\"}"))
+        .andExpect(status().isOk());
+    mvc.perform(put("/api/v1/usuarios/me/despacho").with(user("ana@correo.cl").roles("CLIENTE"))
+            .contentType(MediaType.APPLICATION_JSON).content("{\"direccion\":\"\",\"comuna\":\"Santiago\"}"))
+        .andExpect(status().isBadRequest())
+        .andExpect(jsonPath("$.campos.direccion").value("Ingresa la calle y el número"))
+        .andExpect(jsonPath("$.campos.region").value("Elige la región"));
+    mvc.perform(put("/api/v1/usuarios/me/despacho").with(user("v@mastermartini.cl").roles("VENDEDOR"))
+            .contentType(MediaType.APPLICATION_JSON)
+            .content("{\"direccion\":\"Av. Matta 123\",\"comuna\":\"Santiago\",\"region\":\"Metropolitana\"}"))
+        .andExpect(status().isForbidden());
   }
 
   @Test

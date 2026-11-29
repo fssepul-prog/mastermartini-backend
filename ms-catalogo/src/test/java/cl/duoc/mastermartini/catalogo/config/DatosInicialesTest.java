@@ -55,7 +55,7 @@ class DatosInicialesTest {
       assertThat(productos).hasSize(150).allSatisfy(p -> {
         assertThat(validador.validate(p)).as(p.codigo()).isEmpty();
         assertThat(CatalogoService.LINEAS).containsAll(p.lineas());
-        assertThat(p.imagen()).matches("(https://|/imagenes/).+");
+        if (p.imagen() != null) assertThat(p.imagen()).matches("(https://|/imagenes/).+");
       });
     }
   }

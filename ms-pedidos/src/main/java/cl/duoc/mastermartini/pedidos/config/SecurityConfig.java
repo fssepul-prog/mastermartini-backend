@@ -30,6 +30,13 @@ public class SecurityConfig {
             .requestMatchers(HttpMethod.GET, "/api/v1/estado").permitAll()
             // Spring reenvía los errores a /error: si exigiera sesión, un 403 terminaría llegando como 401.
             .requestMatchers("/error").permitAll()
+            .requestMatchers(HttpMethod.POST, "/api/v1/pedidos").hasRole("CLIENTE")
+            .requestMatchers(HttpMethod.GET, "/api/v1/pedidos/mios").hasRole("CLIENTE")
+            .requestMatchers(HttpMethod.PUT, "/api/v1/pedidos/*/cancelacion").hasRole("CLIENTE")
+            .requestMatchers(HttpMethod.PUT, "/api/v1/pedidos/*/estado").hasAnyRole("VENDEDOR", "ADMIN")
+            .requestMatchers(HttpMethod.GET, "/api/v1/pedidos").hasAnyRole("VENDEDOR", "ADMIN")
+            .requestMatchers("/api/v1/reportes/**").hasRole("ADMIN")
+            // El resto (detalle de un pedido y pendientes) revisa en el servicio si el pedido es de quien pregunta.
             .anyRequest().authenticated());
     return http.build();
   }

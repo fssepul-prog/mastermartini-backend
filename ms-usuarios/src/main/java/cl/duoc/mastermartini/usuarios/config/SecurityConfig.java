@@ -37,6 +37,7 @@ public class SecurityConfig {
             .requestMatchers(HttpMethod.POST, "/api/v1/auth/registro", "/api/v1/auth/login").permitAll()
             // Solo un cliente puede programar o cancelar la eliminación de su propia cuenta.
             .requestMatchers("/api/v1/usuarios/me/eliminacion").hasRole("CLIENTE")
+            .requestMatchers("/api/v1/usuarios/me/despacho").hasRole("CLIENTE")
             .requestMatchers("/api/v1/usuarios/me").authenticated()
             .requestMatchers("/api/v1/usuarios/**").hasRole("ADMIN")
             .anyRequest().authenticated());

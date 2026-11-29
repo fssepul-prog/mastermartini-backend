@@ -37,6 +37,11 @@ public class Usuario {
   private String rutEmpresa;
   private String tipoNegocio;
 
+  // Dirección de despacho: se pide al confirmar el primer pedido, no en el registro.
+  private String direccion;
+  private String comuna;
+  private String region;
+
   @Enumerated(EnumType.STRING)
   @Column(nullable = false)
   private Rol rol = Rol.CLIENTE;
