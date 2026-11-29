@@ -1,0 +1,409 @@
+[
+ {
+  "tipo": "RECETA",
+  "categoria": "Bollería",
+  "linea": "PP",
+  "titulo": "Croissant casero",
+  "detalle": "Video de 19 min · Intermedia",
+  "descripcion": "Aprende a preparar croissants caseros, desde la masa hasta el laminado. En el video se explica paso a paso cómo hacer la masa de hojaldre, trabajando la mantequilla con el rodillo.",
+  "imagen": "receta_croissant",
+  "video": {
+   "titulo": "Croissant casero paso a paso",
+   "videoId": "2n9IwTcRQSk"
+  },
+  "receta": {
+   "ingredientes": [
+    {
+     "nombre": "Harina de fuerza",
+     "cantidad": "285 g"
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": "35 g"
+    },
+    {
+     "nombre": "Agua",
+     "cantidad": "142 g"
+    },
+    {
+     "nombre": "Levadura fresca",
+     "cantidad": "12 g"
+    },
+    {
+     "nombre": "Mantequilla (masa)",
+     "cantidad": "57 g"
+    },
+    {
+     "nombre": "Mantequilla (laminado)",
+     "cantidad": "200 g"
+    },
+    {
+     "nombre": "Huevo batido (para pintar)",
+     "cantidad": "1 unidad"
+    }
+   ],
+   "implementos": [
+    "Rodillo"
+   ],
+   "resumen": [
+    "Prepara la masa con la harina, el azúcar, el agua, la levadura y 57 g de mantequilla.",
+    "Incorpora los 200 g de mantequilla restantes con ayuda del rodillo.",
+    "Pinta los croissants con huevo batido antes de hornear para darles color."
+   ]
+  },
+  "insumos": [
+   "MAR-01",
+   "MAR-03"
+  ],
+  "destacado": true,
+  "modulos": []
+ },
+ {
+  "tipo": "VIDEO",
+  "categoria": "Chocolatería",
+  "linea": "PP",
+  "titulo": "Templado de chocolate",
+  "detalle": "4 min · Avanzada",
+  "descripcion": "Aprende a templar chocolate para que quede brillante y con un quiebre limpio, ideal para bombones, tabletas y coberturas. El video explica las temperaturas del chocolate amargo y semiamargo.",
+  "imagen": "video_templado",
+  "video": {
+   "titulo": "Atemperado de chocolate oscuro",
+   "videoId": "GSh0k8sJ4ro"
+  },
+  "receta": {
+   "ingredientes": [],
+   "implementos": [],
+   "resumen": [
+    "Funde el chocolate a 45–50 °C.",
+    "Enfríalo hasta 27–28 °C.",
+    "Trabájalo a 29–31 °C."
+   ]
+  },
+  "insumos": [
+   "CHO-04",
+   "CHO-05"
+  ],
+  "destacado": false,
+  "modulos": []
+ },
+ {
+  "tipo": "CURSO",
+  "categoria": "Pastelería",
+  "linea": "PP",
+  "titulo": "Pastelería de vitrina",
+  "detalle": "6 módulos · 1 h 17 min · Intermedia",
+  "descripcion": "Aprende bases como el bizcochuelo, la crema pastelera y la masa para tartas, y termina armando tartas de fruta, lemon pie y selva negra. Elige un módulo para ver su video.",
+  "imagen": "curso_vitrina",
+  "video": null,
+  "receta": null,
+  "insumos": [],
+  "destacado": true,
+  "modulos": [
+   {
+    "titulo": "Bizcochuelo esponjoso",
+    "detalle": "13 min",
+    "video": {
+     "titulo": "Cómo hacer bizcochuelo esponjoso",
+     "videoId": "SIN622PrRQg"
+    },
+    "receta": {
+     "ingredientes": [
+      {
+       "nombre": "Huevo",
+       "cantidad": "220 g"
+      },
+      {
+       "nombre": "Azúcar",
+       "cantidad": "120 g"
+      },
+      {
+       "nombre": "Harina 0000",
+       "cantidad": "120 g"
+      },
+      {
+       "nombre": "Esencia de vainilla",
+       "cantidad": "Al gusto"
+      }
+     ],
+     "implementos": [],
+     "resumen": []
+    },
+    "insumos": [
+     "PRE-01"
+    ]
+   },
+   {
+    "titulo": "Crema pastelera",
+    "detalle": "7 min",
+    "video": {
+     "titulo": "Crema pastelera",
+     "videoId": "0VbrIgpM_lM"
+    },
+    "receta": {
+     "ingredientes": [
+      {
+       "nombre": "Leche",
+       "cantidad": "1 litro"
+      },
+      {
+       "nombre": "Azúcar",
+       "cantidad": "250 g"
+      },
+      {
+       "nombre": "Yemas",
+       "cantidad": "12 unidades"
+      },
+      {
+       "nombre": "Maicena",
+       "cantidad": "80 g"
+      }
+     ],
+     "implementos": [],
+     "resumen": []
+    },
+    "insumos": [
+     "PRE-14"
+    ]
+   },
+   {
+    "titulo": "Masa sablée para tartas",
+    "detalle": "11 min",
+    "video": {
+     "titulo": "Masa sablée para tartas",
+     "videoId": "Os3F3OpURLk"
+    },
+    "receta": {
+     "ingredientes": [
+      {
+       "nombre": "Harina 0000",
+       "cantidad": "500 g"
+      },
+      {
+       "nombre": "Mantequilla",
+       "cantidad": "300 g"
+      },
+      {
+       "nombre": "Azúcar flor",
+       "cantidad": "225 g"
+      },
+      {
+       "nombre": "Yema",
+       "cantidad": "90 g"
+      },
+      {
+       "nombre": "Sal",
+       "cantidad": "5 g"
+      },
+      {
+       "nombre": "Ralladura de limón",
+       "cantidad": "Al gusto"
+      },
+      {
+       "nombre": "Vainilla",
+       "cantidad": "Al gusto"
+      }
+     ],
+     "implementos": [],
+     "resumen": []
+    },
+    "insumos": [
+     "MAR-03",
+     "PRE-07"
+    ]
+   },
+   {
+    "titulo": "Tartas de fruta de estación",
+    "detalle": "9 min",
+    "video": {
+     "titulo": "Tartas de fruta de estación",
+     "videoId": "CrwR0j3nRfs"
+    },
+    "receta": {
+     "ingredientes": [],
+     "implementos": [],
+     "resumen": [
+      "Usa la crema pastelera del módulo 2 y la masa sablée del módulo 3."
+     ]
+    },
+    "insumos": [
+     "PRE-04",
+     "REL-04"
+    ]
+   },
+   {
+    "titulo": "Lemon pie",
+    "detalle": "18 min",
+    "video": {
+     "titulo": "Lemon pie",
+     "videoId": "MbQ0UFdZlr8"
+    },
+    "receta": {
+     "ingredientes": [],
+     "implementos": [],
+     "resumen": [
+      "El video muestra el armado final con masa brisée, crema pastelera de limón y merengue."
+     ]
+    },
+    "insumos": [
+     "PRE-04"
+    ]
+   },
+   {
+    "titulo": "Selva negra",
+    "detalle": "20 min",
+    "video": {
+     "titulo": "Selva negra paso a paso",
+     "videoId": "Y7zN__sPsJs"
+    },
+    "receta": {
+     "ingredientes": [
+      {
+       "nombre": "Crema de leche (chantilly)",
+       "cantidad": "250 g"
+      },
+      {
+       "nombre": "Azúcar (chantilly)",
+       "cantidad": "50 g"
+      },
+      {
+       "nombre": "Crema de leche (chantilly de chocolate)",
+       "cantidad": "150 g"
+      },
+      {
+       "nombre": "Chocolate semiamargo",
+       "cantidad": "90 g"
+      },
+      {
+       "nombre": "Agua (chantilly de chocolate)",
+       "cantidad": "30 cc"
+      },
+      {
+       "nombre": "Agua (almíbar)",
+       "cantidad": "115 cc"
+      },
+      {
+       "nombre": "Azúcar (almíbar)",
+       "cantidad": "130 cc"
+      }
+     ],
+     "implementos": [],
+     "resumen": []
+    },
+    "insumos": [
+     "PRE-02",
+     "CRE-04",
+     "CHO-02",
+     "CHO-08"
+    ]
+   }
+  ]
+ },
+ {
+  "tipo": "RECETA",
+  "categoria": "Galletería",
+  "linea": "PP",
+  "titulo": "Galletas de mantequilla",
+  "detalle": "Video de 12 min · Básica",
+  "descripcion": "Una receta base de galletas de mantequilla, ideal para la producción diaria. El video muestra cómo formarlas con manga pastelera y sacar distintas variedades de una sola masa.",
+  "imagen": "receta_galletas",
+  "video": {
+   "titulo": "Galletas de mantequilla o danesas",
+   "videoId": "98yCiolqY14"
+  },
+  "receta": {
+   "ingredientes": [
+    {
+     "nombre": "Mantequilla sin sal a temperatura ambiente",
+     "cantidad": "400 g"
+    },
+    {
+     "nombre": "Azúcar glass",
+     "cantidad": "200 g"
+    },
+    {
+     "nombre": "Esencia de vainilla",
+     "cantidad": "2 cdtas."
+    },
+    {
+     "nombre": "Huevo y clara",
+     "cantidad": "1 + 1"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad": "1/4 cdta."
+    },
+    {
+     "nombre": "Harina de trigo todo uso",
+     "cantidad": "485 g"
+    }
+   ],
+   "implementos": [
+    "Manga pastelera"
+   ],
+   "resumen": [
+    "Prepara la masa base y forma las galletas con la manga pastelera.",
+    "Usa la misma masa para hacer variedades de nuez y de chocolate.",
+    "Decora con glasé o mermelada, chocolate de cobertura, azúcar glass, granillos o pistaches."
+   ]
+  },
+  "insumos": [
+   "MAR-03",
+   "PRE-07",
+   "CHO-07",
+   "REL-03"
+  ],
+  "destacado": false,
+  "modulos": []
+ },
+ {
+  "tipo": "VIDEO",
+  "categoria": "Heladería",
+  "linea": "GE",
+  "titulo": "Base de helado cremoso",
+  "detalle": "46 min · Intermedia",
+  "descripcion": "Entiende cómo se formula una base neutra para helados artesanales. El video explica cómo equilibrar azúcares y sólidos para lograr un helado cremoso y con buen sabor.",
+  "imagen": "video_helado",
+  "video": {
+   "titulo": "Formulación de gelato artesanal italiano",
+   "videoId": "yrdno9C2uhw"
+  },
+  "receta": {
+   "ingredientes": [],
+   "implementos": [],
+   "resumen": [
+    "Diferencias entre el gelato italiano y el helado tradicional.",
+    "Función de los azúcares y balance de sólidos.",
+    "Cálculo del poder anticongelante (PAC) y del poder edulcorante (POD).",
+    "Cómo adaptar la receta a la temperatura de la vitrina.",
+    "Ejercicio práctico para formular una receta base."
+   ]
+  },
+  "insumos": [
+   "GEL-01",
+   "GEL-05",
+   "GEL-07"
+  ],
+  "destacado": false,
+  "modulos": []
+ },
+ {
+  "tipo": "RECETA",
+  "categoria": "Horneo salado",
+  "linea": "FS",
+  "titulo": "Empanadas de horno",
+  "detalle": "Video de 29 min · Intermedia",
+  "descripcion": "Aprende a preparar la masa y armar empanadas de horno con un dorado parejo. El video es una clase magistral de empanadas de pino chilenas.",
+  "imagen": "receta_empanadas",
+  "video": {
+   "titulo": "Clase de empanadas de pino chilenas",
+   "videoId": "3_LIXlYMqPI"
+  },
+  "receta": null,
+  "insumos": [
+   "MAR-04",
+   "MAR-05"
+  ],
+  "destacado": false,
+  "modulos": []
+ }
+]

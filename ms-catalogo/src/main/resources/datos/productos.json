@@ -1,0 +1,2175 @@
+[
+ {
+  "codigo": "CRE-01",
+  "nombre": "Monna Lisa Pro",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based",
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 77990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-02",
+  "nombre": "Decor Up Plus",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 73990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-03",
+  "nombre": "Decor Art",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 73990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-04",
+  "nombre": "Bravo Crem Tetrapack",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/crema-bravo-pasteleria-1.jpg",
+  "precio": 75990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-05",
+  "nombre": "OraSì crema repostera",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 77990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-06",
+  "nombre": "Master Gourmet",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 67990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-07",
+  "nombre": "Cuisine Leve",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 64990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-08",
+  "nombre": "Monna Lisa Deluxe",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 81990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-09",
+  "nombre": "Decor Up",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "GE",
+   "RT"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/02/DECOR-400x400-1.jpg",
+  "precio": 70990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-10",
+  "nombre": "Monna Lisa",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 73990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-11",
+  "nombre": "Bravo Crem cocina",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/crema-bravo-pasteleria-1.jpg",
+  "precio": 64990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-12",
+  "nombre": "OraSì crema de cocina",
+  "categoria": "Cremas",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/CREMA.jpg",
+  "precio": 70990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-13",
+  "nombre": "OraSì crema repostera chica",
+  "categoria": "Cremas",
+  "formato": "48 x 200 ml",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CRE-13.jpg",
+  "precio": 71990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-14",
+  "nombre": "Bravo Crem chica",
+  "categoria": "Cremas",
+  "formato": "24 x 200 ml",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CRE-14.jpg",
+  "precio": 30990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-15",
+  "nombre": "OraSì crema de cocina chica",
+  "categoria": "Cremas",
+  "formato": "48 x 200 ml",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CRE-15.jpg",
+  "precio": 66990,
+  "credito": null
+ },
+ {
+  "codigo": "CRE-16",
+  "nombre": "Bravo Crem cocina chica",
+  "categoria": "Cremas",
+  "formato": "48 x 200 ml",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CRE-16.jpg",
+  "precio": 61990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-01",
+  "nombre": "Must Arabica en grano",
+  "categoria": "Café",
+  "formato": "1 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 33990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-02",
+  "nombre": "Must Gran Espresso en grano",
+  "categoria": "Café",
+  "formato": "1 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 32990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-03",
+  "nombre": "Must Cremoso cápsulas",
+  "categoria": "Café",
+  "formato": "10 x 10 unid",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 68990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-04",
+  "nombre": "Must Ristretto cápsulas",
+  "categoria": "Café",
+  "formato": "10 x 10 unid",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 68990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-05",
+  "nombre": "Must Decaffeinato cápsulas",
+  "categoria": "Café",
+  "formato": "10 x 10 unid",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 71990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-06",
+  "nombre": "Must Cremoso en grano",
+  "categoria": "Café",
+  "formato": "1 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 29990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-07",
+  "nombre": "Must Forever en grano",
+  "categoria": "Café",
+  "formato": "1 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 28990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-08",
+  "nombre": "Must Gran Arabica en grano",
+  "categoria": "Café",
+  "formato": "1 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 35990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-09",
+  "nombre": "Must Napoli cápsulas",
+  "categoria": "Café",
+  "formato": "10 x 10 unid",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 68990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-10",
+  "nombre": "Must Lungo cápsulas",
+  "categoria": "Café",
+  "formato": "10 x 10 unid",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 68990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-11",
+  "nombre": "Must Cortado cápsulas",
+  "categoria": "Café",
+  "formato": "10 x 10 unid",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 68990,
+  "credito": null
+ },
+ {
+  "codigo": "CAF-12",
+  "nombre": "Must Arabica cápsulas",
+  "categoria": "Café",
+  "formato": "10 x 10 unid",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MUST-GRANO.jpg",
+  "precio": 71990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-01",
+  "nombre": "OraSì Barista Avena",
+  "categoria": "Bebidas vegetales",
+  "formato": "6 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/BEBIDAS-VEGETALES.jpg",
+  "precio": 25990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-02",
+  "nombre": "OraSì Barista Almendra",
+  "categoria": "Bebidas vegetales",
+  "formato": "6 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/BEBIDAS-VEGETALES.jpg",
+  "precio": 25990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-03",
+  "nombre": "OraSì Barista Soya",
+  "categoria": "Bebidas vegetales",
+  "formato": "6 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/BEBIDAS-VEGETALES.jpg",
+  "precio": 25990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-04",
+  "nombre": "OraSì Arroz",
+  "categoria": "Bebidas vegetales",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-04.jpg",
+  "precio": 44990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-05",
+  "nombre": "OraSì Soya",
+  "categoria": "Bebidas vegetales",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-05.jpg",
+  "precio": 44990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-06",
+  "nombre": "OraSì Avena",
+  "categoria": "Bebidas vegetales",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-06.jpg",
+  "precio": 47990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-07",
+  "nombre": "OraSì Coco",
+  "categoria": "Bebidas vegetales",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-07.jpg",
+  "precio": 44990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-08",
+  "nombre": "OraSì Almendra",
+  "categoria": "Bebidas vegetales",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-08.jpg",
+  "precio": 42990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-09",
+  "nombre": "OraSì Avellana",
+  "categoria": "Bebidas vegetales",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-09.jpg",
+  "precio": 47990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-10",
+  "nombre": "OraSì Soya sin azúcar",
+  "categoria": "Bebidas vegetales",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-10.jpg",
+  "precio": 44990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-11",
+  "nombre": "OraSì Bio Avena",
+  "categoria": "Bebidas vegetales",
+  "formato": "6 x 1 L",
+  "sellos": [
+   "Plant Based",
+   "Nuevo"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-11.jpg",
+  "precio": 25990,
+  "credito": null
+ },
+ {
+  "codigo": "BEB-12",
+  "nombre": "OraSì Bio Almendra",
+  "categoria": "Bebidas vegetales",
+  "formato": "6 x 1 L",
+  "sellos": [
+   "Plant Based",
+   "Nuevo"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/BEB-12.jpg",
+  "precio": 25990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-01",
+  "nombre": "Premezcla Bizcocho Vainilla",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 41990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-02",
+  "nombre": "Premezcla Bizcocho Chocolate",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 45990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-03",
+  "nombre": "Premezcla Brownie",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 56990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-04",
+  "nombre": "Premezcla Masa Dulce",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 39990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-05",
+  "nombre": "Premezcla Hallulla Mantequilla",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 34990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-06",
+  "nombre": "Premezcla Magdalenas",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 43990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-07",
+  "nombre": "Azúcar Glass",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 22990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-08",
+  "nombre": "Polvos de Hornear",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 64990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-09",
+  "nombre": "Calda Delicia Rem 3 Leches",
+  "categoria": "Premezclas e insumos",
+  "formato": "12 x 1 L",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Tres_leches_cake.jpg",
+  "precio": 59990,
+  "credito": "Foto \"Tres leches cake\" de stu_spivack, CC BY-SA 2.0 (Wikimedia Commons)"
+ },
+ {
+  "codigo": "PRE-10",
+  "nombre": "Premezcla Master Cake Vainilla",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 42990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-11",
+  "nombre": "Premezcla Base Soft",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 39990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-12",
+  "nombre": "Premezcla Hallulla Grasa",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Delice-2.jpg",
+  "precio": 32990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-13",
+  "nombre": "Easy, crema pastelera en frío",
+  "categoria": "Premezclas e insumos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://www.martiniprofessional.it/img/containers/assets/products/martini-master/fiorfiore-pasticceria-easy-bliss-divinaplus-scaled-e1673365630888.jpg/a6ad2b6181cb3413ef9878bfb06286ad/fiorfiore-pasticceria-easy-bliss-divinaplus-scaled-e1673365630888.jpg",
+  "precio": 69990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-14",
+  "nombre": "Delice Crema Pastelera",
+  "categoria": "Premezclas e insumos",
+  "formato": "12 x 400 g",
+  "sellos": [
+   "Nuevo"
+  ],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-14.jpg",
+  "precio": 49990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-15",
+  "nombre": "Delice Crema Chantilly",
+  "categoria": "Premezclas e insumos",
+  "formato": "12 x 400 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-15.jpg",
+  "precio": 53990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-16",
+  "nombre": "Delice Merengue",
+  "categoria": "Premezclas e insumos",
+  "formato": "10 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-16.jpg",
+  "precio": 49990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-17",
+  "nombre": "Delice Azúcar Glass",
+  "categoria": "Premezclas e insumos",
+  "formato": "10 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-17.jpg",
+  "precio": 17990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-18",
+  "nombre": "Delice Polvo de Hornear",
+  "categoria": "Premezclas e insumos",
+  "formato": "10 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-18.jpg",
+  "precio": 51990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-19",
+  "nombre": "Delice Azúcar Morena",
+  "categoria": "Premezclas e insumos",
+  "formato": "6 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-19.jpg",
+  "precio": 17990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-20",
+  "nombre": "Delice Coco Rallado",
+  "categoria": "Premezclas e insumos",
+  "formato": "12 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-20.jpg",
+  "precio": 83990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-21",
+  "nombre": "Fondant",
+  "categoria": "Premezclas e insumos",
+  "formato": "8 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "PP"
+  ],
+  "imagen": "/imagenes/PRE-21.jpg",
+  "precio": 71990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-22",
+  "nombre": "Delipan Levadura",
+  "categoria": "Premezclas e insumos",
+  "formato": "20 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP"
+  ],
+  "imagen": "/imagenes/PRE-22.jpg",
+  "precio": 135990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-23",
+  "nombre": "Bravo Levadura instantánea",
+  "categoria": "Premezclas e insumos",
+  "formato": "20 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-23.jpg",
+  "precio": 135990,
+  "credito": null
+ },
+ {
+  "codigo": "PRE-24",
+  "nombre": "Bravo Levadura instantánea (chica)",
+  "categoria": "Premezclas e insumos",
+  "formato": "12 x 125 g",
+  "sellos": [],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/PRE-24.jpg",
+  "precio": 28990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-01",
+  "nombre": "Caribe Dark (discos sucedáneo)",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Chocolates-Sucedaneos-1.jpg",
+  "precio": 119990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-02",
+  "nombre": "Caravella Escamas Dark",
+  "categoria": "Chocolates",
+  "formato": "8 x 2 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Chocolates-Sucedaneos-1.jpg",
+  "precio": 119990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-03",
+  "nombre": "Centram Pistacchio (cobertura de color)",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Carnavalle-coberturas-color.jpg",
+  "precio": 159990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-04",
+  "nombre": "Ariba Dark 57%",
+  "categoria": "Chocolates",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS",
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/ARIBA-DARK-57.jpg",
+  "precio": 129990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-05",
+  "nombre": "Ariba Dark 72%",
+  "categoria": "Chocolates",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS",
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/Ariba-Dark-Disco-72-Cacao.jpg",
+  "precio": 139990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-06",
+  "nombre": "Ariba Zero Latte",
+  "categoria": "Chocolates",
+  "formato": "1 x 10 kg",
+  "sellos": [
+   "Vegano",
+   "Nuevo"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Ariba-Zero-latto-chocolate-vegano.jpg",
+  "precio": 159990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-07",
+  "nombre": "Caravella Cover Cacao",
+  "categoria": "Chocolates",
+  "formato": "1 x 5 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Caravella-chocolate-sucedaneos.jpg",
+  "precio": 37990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-08",
+  "nombre": "Ariba Cacao en Polvo",
+  "categoria": "Chocolates",
+  "formato": "6 x 1 kg",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/Ariba-Chocolates-puros.jpg",
+  "precio": 83990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-09",
+  "nombre": "Golden Cioc chocolate líquido",
+  "categoria": "Chocolates",
+  "formato": "12 x 1 L",
+  "sellos": [],
+  "lineas": [
+   "FS",
+   "GE",
+   "RT"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/GOLDEN-CIOC.jpg",
+  "precio": 107990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-10",
+  "nombre": "Caribe Leche (discos sucedáneo)",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Chocolates-Sucedaneos-1.jpg",
+  "precio": 119990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-11",
+  "nombre": "Caribe Blanco (discos sucedáneo)",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Chocolates-Sucedaneos-1.jpg",
+  "precio": 119990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-12",
+  "nombre": "Caribe Chips",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/DARK-GOTITAS.jpg",
+  "precio": 139990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-13",
+  "nombre": "Caravella Escamas Leche",
+  "categoria": "Chocolates",
+  "formato": "8 x 2 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/LECHE-1.jpg",
+  "precio": 119990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-14",
+  "nombre": "Caravella Escamas Blanco",
+  "categoria": "Chocolates",
+  "formato": "8 x 2 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/CHOCOLATE-BLANCO.jpg",
+  "precio": 119990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-15",
+  "nombre": "Centram Orange (cobertura de color)",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Carnavalle-coberturas-color.jpg",
+  "precio": 159990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-16",
+  "nombre": "Centram Berry (cobertura de color)",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Carnavalle-coberturas-color.jpg",
+  "precio": 159990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-17",
+  "nombre": "Centram Lemon (cobertura de color)",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Carnavalle-coberturas-color.jpg",
+  "precio": 159990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-18",
+  "nombre": "Centram Blue (cobertura de color)",
+  "categoria": "Chocolates",
+  "formato": "1 x 20 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Carnavalle-coberturas-color.jpg",
+  "precio": 159990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-19",
+  "nombre": "Ariba Blanco 31%",
+  "categoria": "Chocolates",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/Ariba-Chocolates-puros.jpg",
+  "precio": 129990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-20",
+  "nombre": "Ariba Leche 32%",
+  "categoria": "Chocolates",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS",
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/Ariba-Leche-Disco-32-Cacao.jpg",
+  "precio": 129990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-21",
+  "nombre": "Caravella Cover Blanco",
+  "categoria": "Chocolates",
+  "formato": "1 x 5 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/CARAVELLA.jpg",
+  "precio": 37990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-22",
+  "nombre": "Caravella Ice Cacao",
+  "categoria": "Chocolates",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS",
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/ICE-CACAO-COCOA.jpg",
+  "precio": 89990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-23",
+  "nombre": "Caravella Dark (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "12 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-23.jpg",
+  "precio": 106990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-24",
+  "nombre": "Caravella Alfajor (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "12 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-24.jpg",
+  "precio": 106990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-25",
+  "nombre": "Caravella Leche (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "12 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-25.jpg",
+  "precio": 106990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-26",
+  "nombre": "Caravella Blanco (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "12 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-26.jpg",
+  "precio": 106990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-27",
+  "nombre": "Caravella Chips (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "12 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-27.jpg",
+  "precio": 106990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-28",
+  "nombre": "Caravella Deco Escamas Dark",
+  "categoria": "Chocolates",
+  "formato": "6 x 650 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-28.jpg",
+  "precio": 38990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-29",
+  "nombre": "Caravella Deco Escamas Leche",
+  "categoria": "Chocolates",
+  "formato": "6 x 650 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-29.jpg",
+  "precio": 38990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-30",
+  "nombre": "Caravella Deco Escamas Blanco",
+  "categoria": "Chocolates",
+  "formato": "6 x 650 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-30.jpg",
+  "precio": 38990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-31",
+  "nombre": "Carnevale Orange",
+  "categoria": "Chocolates",
+  "formato": "12 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-31.jpg",
+  "precio": 59990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-32",
+  "nombre": "Carnevale Berry",
+  "categoria": "Chocolates",
+  "formato": "12 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-32.jpg",
+  "precio": 59990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-33",
+  "nombre": "Carnevale Lemon",
+  "categoria": "Chocolates",
+  "formato": "12 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-33.jpg",
+  "precio": 59990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-34",
+  "nombre": "Carnevale Pistacchio",
+  "categoria": "Chocolates",
+  "formato": "12 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-34.jpg",
+  "precio": 59990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-35",
+  "nombre": "Carnevale Blue",
+  "categoria": "Chocolates",
+  "formato": "12 x 500 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-35.jpg",
+  "precio": 59990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-36",
+  "nombre": "Ariba Blanco 31% (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "6 x 650 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-36.jpg",
+  "precio": 58990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-37",
+  "nombre": "Ariba Leche 32% (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "6 x 650 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-37.jpg",
+  "precio": 58990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-38",
+  "nombre": "Ariba Dark 57% (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "6 x 650 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-38.jpg",
+  "precio": 58990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-39",
+  "nombre": "Ariba Dark 72% (bolsa)",
+  "categoria": "Chocolates",
+  "formato": "6 x 650 g",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-39.jpg",
+  "precio": 58990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-40",
+  "nombre": "Caravella Mini Fondue",
+  "categoria": "Chocolates",
+  "formato": "10 x 300 g",
+  "sellos": [
+   "Nuevo"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-40.jpg",
+  "precio": 39990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-41",
+  "nombre": "Caravella Mini Leche",
+  "categoria": "Chocolates",
+  "formato": "10 x 300 g",
+  "sellos": [
+   "Nuevo"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-41.jpg",
+  "precio": 39990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-42",
+  "nombre": "Caravella Mini Blanco",
+  "categoria": "Chocolates",
+  "formato": "10 x 300 g",
+  "sellos": [
+   "Nuevo"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-42.jpg",
+  "precio": 39990,
+  "credito": null
+ },
+ {
+  "codigo": "CHO-43",
+  "nombre": "Caravella Mini Chips",
+  "categoria": "Chocolates",
+  "formato": "10 x 300 g",
+  "sellos": [
+   "Nuevo"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CHO-43.jpg",
+  "precio": 39990,
+  "credito": null
+ },
+ {
+  "codigo": "REL-01",
+  "nombre": "Caravella Avellana TR",
+  "categoria": "Rellenos",
+  "formato": "1 x 5 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://www.martiniprofessional.it/img/containers/assets/products/martini-master/2_crem-nocciola-1.png/0489bffcd25f663dcf9df7c63da7d1c3/2_crem-nocciola-1.png",
+  "precio": 41990,
+  "credito": null
+ },
+ {
+  "codigo": "REL-02",
+  "nombre": "Manfrey Dulce de Leche",
+  "categoria": "Rellenos",
+  "formato": "1 x 10 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/357191-250-250/1667233.jpg?v=638776716429730000",
+  "precio": 37990,
+  "credito": null
+ },
+ {
+  "codigo": "REL-03",
+  "nombre": "Mermelada variedad sabores",
+  "categoria": "Rellenos",
+  "formato": "1 x 3 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://www.martiniprofessional.it/img/containers/assets/ae40aq_confettura-extra-albicocca-%282%29.png/15227103d10da9da76c18bf832c815c4/ae40aq_confettura-extra-albicocca-%282%29.png",
+  "precio": 13990,
+  "credito": null
+ },
+ {
+  "codigo": "REL-04",
+  "nombre": "Brillo Gel Neutro",
+  "categoria": "Rellenos",
+  "formato": "1 x 4 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://www.martiniprofessional.it/img/containers/assets/products/martini-master/mirall.png/388b8457c4886dc384940a6643e2e2a5/mirall.png",
+  "precio": 23990,
+  "credito": null
+ },
+ {
+  "codigo": "REL-05",
+  "nombre": "Caravella Avellana TR (balde grande)",
+  "categoria": "Rellenos",
+  "formato": "1 x 13 kg",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://www.martiniprofessional.it/img/containers/assets/products/martini-master/2_crem-nocciola-1.png/0489bffcd25f663dcf9df7c63da7d1c3/2_crem-nocciola-1.png",
+  "precio": 103990,
+  "credito": null
+ },
+ {
+  "codigo": "REL-06",
+  "nombre": "Amanda Manjar repostero",
+  "categoria": "Rellenos",
+  "formato": "1 x 12 kg",
+  "sellos": [],
+  "lineas": [
+   "PP"
+  ],
+  "imagen": "/imagenes/REL-06.jpg",
+  "precio": 42990,
+  "credito": null
+ },
+ {
+  "codigo": "REL-07",
+  "nombre": "Caravella Filling Nocciola",
+  "categoria": "Rellenos",
+  "formato": "12 x 750 g",
+  "sellos": [],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/REL-07.jpg",
+  "precio": 91990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-01",
+  "nombre": "Gran Master Hoja",
+  "categoria": "Margarinas y mantecas",
+  "formato": "20 x 1 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Margarinas-1.jpg",
+  "precio": 95990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-02",
+  "nombre": "Master Export Hoja",
+  "categoria": "Margarinas y mantecas",
+  "formato": "5 x 2 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Margarinas-1.jpg",
+  "precio": 49990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-03",
+  "nombre": "Gran Master Horneo",
+  "categoria": "Margarinas y mantecas",
+  "formato": "20 x 1 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MARGARINAS.jpg",
+  "precio": 83990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-04",
+  "nombre": "Master Export Horneo",
+  "categoria": "Margarinas y mantecas",
+  "formato": "8 x 2,5 kg",
+  "sellos": [
+   "Vegano",
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MARGARINAS.jpg",
+  "precio": 87990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-05",
+  "nombre": "Unigra Especial (manteca)",
+  "categoria": "Margarinas y mantecas",
+  "formato": "20 x 1 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/MANTECA-1.jpg",
+  "precio": 79990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-06",
+  "nombre": "Plaia Hoja",
+  "categoria": "Margarinas y mantecas",
+  "formato": "20 x 1 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/Margarinas-1.jpg",
+  "precio": 85990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-07",
+  "nombre": "Plaia Horneo",
+  "categoria": "Margarinas y mantecas",
+  "formato": "20 x 1 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MARGARINAS.jpg",
+  "precio": 75990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-08",
+  "nombre": "Gioia Gold",
+  "categoria": "Margarinas y mantecas",
+  "formato": "8 x 2,5 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/07/MARGARINAS.jpg",
+  "precio": 91990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-09",
+  "nombre": "Tropical Vegetal Palma (manteca)",
+  "categoria": "Margarinas y mantecas",
+  "formato": "10 x 1 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/M-M.jpg",
+  "precio": 39990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-10",
+  "nombre": "Vitabake Plus Vegetal (manteca)",
+  "categoria": "Margarinas y mantecas",
+  "formato": "10 x 1 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/M-M.jpg",
+  "precio": 38990,
+  "credito": null
+ },
+ {
+  "codigo": "MAR-11",
+  "nombre": "Vita Bake Manteca 32-35",
+  "categoria": "Margarinas y mantecas",
+  "formato": "12 x 1 kg",
+  "sellos": [
+   "Origen vegetal"
+  ],
+  "lineas": [
+   "PP",
+   "RT"
+  ],
+  "imagen": "/imagenes/MAR-11.jpg",
+  "precio": 47990,
+  "credito": null
+ },
+ {
+  "codigo": "ACE-01",
+  "nombre": "Top Frit Maravilla",
+  "categoria": "Aceites",
+  "formato": "4 x 5 L",
+  "sellos": [],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/ACEITE.jpg",
+  "precio": 59990,
+  "credito": null
+ },
+ {
+  "codigo": "ACE-02",
+  "nombre": "Premium Frit Maravilla Palma",
+  "categoria": "Aceites",
+  "formato": "2 x 10 L",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/ACEITE.jpg",
+  "precio": 51990,
+  "credito": null
+ },
+ {
+  "codigo": "ACE-03",
+  "nombre": "Vita Frit Oleína Palma",
+  "categoria": "Aceites",
+  "formato": "4 x 5 L",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/ACEITE.jpg",
+  "precio": 47990,
+  "credito": null
+ },
+ {
+  "codigo": "ACE-04",
+  "nombre": "Oliva Vita",
+  "categoria": "Aceites",
+  "formato": "1 x 5 L",
+  "sellos": [],
+  "lineas": [
+   "FS",
+   "RT"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/ACEITE.jpg",
+  "precio": 59990,
+  "credito": null
+ },
+ {
+  "codigo": "ACE-05",
+  "nombre": "Vita Frit Oleína Palma (bidón)",
+  "categoria": "Aceites",
+  "formato": "1 x 20 L",
+  "sellos": [],
+  "lineas": [
+   "FS"
+  ],
+  "imagen": "https://mastermartini.cl/wp-content/uploads/2023/06/ACEITE.jpg",
+  "precio": 47990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-01",
+  "nombre": "Base líquida UHT Blanca",
+  "categoria": "Gelatería",
+  "formato": "12 x 1 L",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/BASE-UJT-BLANCO.jpg",
+  "precio": 53990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-02",
+  "nombre": "Base líquida UHT Vainilla",
+  "categoria": "Gelatería",
+  "formato": "12 x 1 L",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/vainilla.jpg",
+  "precio": 55990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-03",
+  "nombre": "Base líquida UHT OraSì Soya",
+  "categoria": "Gelatería",
+  "formato": "12 x 1 L",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/SOYA.jpg",
+  "precio": 58990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-04",
+  "nombre": "Base en polvo Cremoso+",
+  "categoria": "Gelatería",
+  "formato": "1 x 2 kg",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/cremoso.jpg",
+  "precio": 23990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-05",
+  "nombre": "Pasta Strawberry",
+  "categoria": "Gelatería",
+  "formato": "1 x 3 kg",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/PASTA-STRAWBERRY.jpg",
+  "precio": 41990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-06",
+  "nombre": "Pasta Pistacho Diamante Verde",
+  "categoria": "Gelatería",
+  "formato": "1 x 3 kg",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/02/PISTACHO-400x400-1.jpg",
+  "precio": 83990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-07",
+  "nombre": "Variegato Frutos del Bosque",
+  "categoria": "Gelatería",
+  "formato": "1 x 3 kg",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/02/VARIEGATO-FRUTTI-400x400-1.jpg",
+  "precio": 35990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-08",
+  "nombre": "Variegato Guinda Ácida",
+  "categoria": "Gelatería",
+  "formato": "1 x 3 kg",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/02/AMARENA-400x400-1.jpg",
+  "precio": 38990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-09",
+  "nombre": "Brunella Gianduja",
+  "categoria": "Gelatería",
+  "formato": "1 x 5 kg",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/03/GIANDIUA.jpg",
+  "precio": 54990,
+  "credito": null
+ },
+ {
+  "codigo": "GEL-10",
+  "nombre": "Salsa topping Cacao",
+  "categoria": "Gelatería",
+  "formato": "1 x 1 kg",
+  "sellos": [],
+  "lineas": [
+   "GE"
+  ],
+  "imagen": "https://martinigelato.cl/wp-content/uploads/2023/02/TOP-CACAO-400x400-1.jpg",
+  "precio": 8990,
+  "credito": null
+ },
+ {
+  "codigo": "BOL-01",
+  "nombre": "Casa Giani Croissant París fermentado",
+  "categoria": "Bollería congelada",
+  "formato": "3 x 60 unid",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "/imagenes/BOL-01.jpg",
+  "precio": 85990,
+  "credito": null
+ },
+ {
+  "codigo": "BOL-02",
+  "nombre": "Casa Giani Croissant París sin relleno",
+  "categoria": "Bollería congelada",
+  "formato": "2 x 30 unid",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "/imagenes/BOL-02.jpg",
+  "precio": 30990,
+  "credito": null
+ },
+ {
+  "codigo": "BOL-03",
+  "nombre": "Casa Giani Croissant hotelero sin relleno",
+  "categoria": "Bollería congelada",
+  "formato": "2 x 50 unid",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "/imagenes/BOL-03.jpg",
+  "precio": 34990,
+  "credito": null
+ },
+ {
+  "codigo": "BOL-04",
+  "nombre": "Casa Giani Croissant sin relleno",
+  "categoria": "Bollería congelada",
+  "formato": "2 x 35 unid",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "/imagenes/BOL-04.jpg",
+  "precio": 31990,
+  "credito": null
+ },
+ {
+  "codigo": "BOL-05",
+  "nombre": "Casa Giani Donut azucarada",
+  "categoria": "Bollería congelada",
+  "formato": "1 x 40 unid",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "/imagenes/BOL-05.jpg",
+  "precio": 23990,
+  "credito": null
+ },
+ {
+  "codigo": "BOL-06",
+  "nombre": "Casa Giani Berlín sin relleno",
+  "categoria": "Bollería congelada",
+  "formato": "1 x 24 unid",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "/imagenes/BOL-06.jpg",
+  "precio": 12990,
+  "credito": null
+ },
+ {
+  "codigo": "BOL-07",
+  "nombre": "Casa Giani Berlín relleno con crema pastelera",
+  "categoria": "Bollería congelada",
+  "formato": "1 x 24 unid",
+  "sellos": [],
+  "lineas": [
+   "PP",
+   "FS"
+  ],
+  "imagen": "/imagenes/BOL-07.jpg",
+  "precio": 17990,
+  "credito": null
+ },
+ {
+  "codigo": "CER-01",
+  "nombre": "Mix Sole Avena Tradicional",
+  "categoria": "Cereales y proteína vegetal",
+  "formato": "12 x 750 g",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CER-01.jpg",
+  "precio": 27990,
+  "credito": null
+ },
+ {
+  "codigo": "CER-02",
+  "nombre": "Mix Sole Avena Instantánea",
+  "categoria": "Cereales y proteína vegetal",
+  "formato": "12 x 750 g",
+  "sellos": [
+   "Plant Based"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CER-02.jpg",
+  "precio": 27990,
+  "credito": null
+ },
+ {
+  "codigo": "CER-03",
+  "nombre": "Vegan Up! proteína de soya texturizada",
+  "categoria": "Cereales y proteína vegetal",
+  "formato": "12 x 450 g",
+  "sellos": [
+   "Plant Based",
+   "Vegano"
+  ],
+  "lineas": [
+   "RT"
+  ],
+  "imagen": "/imagenes/CER-03.jpg",
+  "precio": 49990,
+  "credito": null
+ }
+]
